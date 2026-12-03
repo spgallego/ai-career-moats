@@ -7,9 +7,9 @@ A Claude Code skill that researches it from public evidence, for your background
 
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-D97757)](#install)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Version](https://img.shields.io/badge/version-0.1.0-lightgrey)](.claude-plugin/plugin.json)
+[![Version](https://img.shields.io/badge/version-0.1.1-lightgrey)](.claude-plugin/plugin.json)
 
-<img src="example/applied-maths/1_ranking.png" alt="Share of working time behind durable human moats, by field" width="760">
+<img src="https://raw.githubusercontent.com/spgallego/ai-career-moats/assets/example/applied-maths/1_ranking.png" alt="Share of working time behind durable human moats, by field" width="760">
 
 <sub>Example: seven applied-maths fields, compared for a maths-and-physics background · <a href="https://github.com/spgallego/ai-career-moats/blob/assets/example/applied-maths/report.pdf">full report (PDF)</a> · <a href="https://github.com/spgallego/ai-career-moats/blob/assets/example/applied-maths/scores.csv">scores (CSV)</a></sub>
 
@@ -34,7 +34,7 @@ A 4–5 page report (HTML + PDF) with:
 - **A decision note** written for your background and priorities.
 
 <div align="center">
-<img src="example/applied-maths/2_heatmap.png" alt="Task heatmap: 57 tasks scored on seven factors" width="560">
+<img src="https://raw.githubusercontent.com/spgallego/ai-career-moats/assets/example/applied-maths/2_heatmap.png" alt="Task heatmap: 57 tasks scored on seven factors" width="560">
 </div>
 
 ## Install
@@ -91,7 +91,7 @@ skills/ai-career-moats/
   framework.md           factors, anchors, rules, robustness, safeguards
   evidence.md            prior research the run builds on (checked Dec 2026)
   report-template.md     reference design for the report
-example/applied-maths/   a finished run: charts and framework logs (PDF and CSV on the assets branch)
+example/applied-maths/   a finished run: framework logs (report, charts and scores on the assets branch)
 ```
 
 ## License
