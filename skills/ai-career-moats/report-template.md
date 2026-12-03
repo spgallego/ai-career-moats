@@ -1,3 +1,8 @@
+# Report template
+
+A finished example report (HTML and CSS, no scripts). It is the reference for the report's structure and visual design: copy the markup and styles into your own `.html` output and replace all of the content.
+
+```html
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Applied-maths careers: where durable human value survives AI</title>
@@ -396,3 +401,4 @@ ul.tight li::marker { color: var(--ink3); }
 
 </section>
 </body></html>
+```

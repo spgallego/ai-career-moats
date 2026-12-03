@@ -11,7 +11,7 @@ Builds an evidence-graded, one-shot review of which tasks in a person's candidat
 Supporting files in this folder:
 - `framework.md`: the scoring framework (factors, anchors, flag rule, ranking, robustness, safeguards). Reuse it as-is.
 - `evidence.md`: what prior research already established. Build on it; don't redo it.
-- `report-template.html`: a finished example report. It is the reference for structure and visual design.
+- `report-template.md`: a finished example report. It is the reference for structure and visual design.
 
 ## Step 1: Intake (ask everything now, before any research)
 
@@ -69,7 +69,7 @@ Use parallel research agents for the web research if your environment supports t
 
 ## Step 6: Phase C, the report
 
-Follow the structure and visual style of `report-template.html`, and replace all of its content.
+Follow the structure and visual style of `report-template.md`, and replace all of its content.
 - **Page 1, the answer:** a title that states the conclusion, the ranking chart with rank stability (mean rank, top-2 share) beside it; if you add a range around a share, it must contain its point estimate, or explain why it does not, 3–5 key findings, a decision note written for this person's background and priorities, and one line on confidence.
 - **Task heatmap:** scores 0–3 printed in cells, evidence grades as superscripts, markers for flags and low-confidence scores, and a plain-language legend.
 - **Field cards:** durable and high-risk shares, moat types and decay, crowding/transfer/ladder, "invest in", "delegate", one indicator to watch, one "what would change this".

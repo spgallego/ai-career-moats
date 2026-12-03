@@ -11,7 +11,7 @@ A Claude Code skill that researches it from public evidence, for your background
 
 <img src="example/applied-maths/1_ranking.png" alt="Share of working time behind durable human moats, by field" width="760">
 
-<sub>Example: seven applied-maths fields, compared for a maths-and-physics background · <a href="example/applied-maths/report.pdf">full report (PDF)</a></sub>
+<sub>Example: seven applied-maths fields, compared for a maths-and-physics background · <a href="https://github.com/spgallego/ai-career-moats/blob/assets/example/applied-maths/report.pdf">full report (PDF)</a></sub>
 
 </div>
 
@@ -90,7 +90,7 @@ skills/ai-career-moats/
   SKILL.md               the procedure
   framework.md           factors, anchors, rules, robustness, safeguards
   evidence.md            prior research the run builds on (checked Dec 2026)
-  report-template.html   reference design for the report
+  report-template.md     reference design for the report
 example/applied-maths/   a finished run: report, scores, framework logs
 ```
 
