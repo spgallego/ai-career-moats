@@ -1,0 +1,14 @@
+{
+  "name": "ai-career-moats",
+  "owner": {
+    "name": "spgallego"
+  },
+  "description": "One plugin: an evidence-graded AI career-moat review for your own background.",
+  "plugins": [
+    {
+      "name": "ai-career-moats",
+      "source": "./",
+      "description": "Evidence-graded review of which tasks in your candidate careers keep durable human value as AI advances."
+    }
+  ]
+}

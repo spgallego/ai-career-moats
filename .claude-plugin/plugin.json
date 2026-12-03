@@ -1,0 +1,22 @@
+{
+  "name": "ai-career-moats",
+  "displayName": "AI Career Moats",
+  "description": "Evidence-graded review of which tasks in your candidate careers keep durable human value as AI advances. Produces a short HTML + PDF report for your background.",
+  "version": "0.1.0",
+  "author": {
+    "name": "spgallego",
+    "url": "https://github.com/spgallego"
+  },
+  "homepage": "https://github.com/spgallego/ai-career-moats",
+  "repository": "https://github.com/spgallego/ai-career-moats",
+  "license": "MIT",
+  "keywords": [
+    "career",
+    "ai",
+    "future-of-work",
+    "automation",
+    "skills",
+    "research",
+    "jobs"
+  ]
+}
